@@ -1,0 +1,28 @@
+[project]
+name = "protein-structure-toolkit"
+version = "0.1.0"
+description = "Protein sequence and 3-D structure analysis: alignment, conservation, hydropathy and transmembrane prediction, structure superposition, contacts, AlphaFold confidence, pore profiles of ion channels, pockets and coevolution."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "George Dickinson" }]
+
+[project.scripts]
+protkit = "protkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["protkit*"]
+
+[tool.setuptools.package-data]
+"protkit.web" = ["static/*", "static/**/*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "UP"]
+# E741: backbone atom names N, CA, C, O are the standard variable names in structural biology code
+ignore = ["E741"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
