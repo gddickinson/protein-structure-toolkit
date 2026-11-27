@@ -10,7 +10,7 @@
 | `docs/methods.md` | Per tool: algorithm, validation as measured, references |
 | `docs/img/` | Screenshots used by the README (from `scripts/screenshots.py --shots`) |
 | `run_web.py` | Start the FastAPI app on http://127.0.0.1:8276 |
-| `app.sh`, `start.sh`, `stop.sh` | Start/stop the web app in the background (`./app.sh start\|stop\|status\|restart [--port N] [--open]`; pid, port and log in `.run/`, git-ignored); first start creates `.venv` if needed |
+| `app.sh`, `start.sh`, `stop.sh`, `Start.command`, `Stop.command` | Start/stop the web app in the background (`./app.sh start\|stop\|status\|restart [--port N] [--open]`; pid, port and log in `.run/`, git-ignored); first start creates `.venv` if needed; the `.command` files are the macOS double-click versions |
 | `pyproject.toml` | Package metadata, ruff (E741 ignored: N, CA, C, O names), pytest settings |
 | `requirements*.txt` | Pinned dependencies (numpy, scipy, scikit-learn, Pillow, FastAPI...; no Biopython) |
 
